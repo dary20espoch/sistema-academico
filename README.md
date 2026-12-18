@@ -24,3 +24,5 @@ gunicorn app:app
 
 - **Build Command:** `pip install -r requirements.txt`
 - **Start Command:** `gunicorn app:app`
+
+https://sistema-academico-s45z.onrender.com
